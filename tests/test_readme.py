@@ -21,6 +21,7 @@ def test_readme_opens_with_the_question() -> None:
     assert "58859be" in text
     assert "00060" in text
     assert "p_sfha" in text
+    assert "8b06977" in text
     assert "1,265" in text
     assert "1,550" in text
     assert "1,450" in text

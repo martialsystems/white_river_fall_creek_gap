@@ -2,7 +2,7 @@
 
 Public GitHub. MIT. Question: Does lagged Fall Creek (Q) (plus Nora) beat Nora-only persistence at Indianapolis / Centerton on the same WY2019 to 2020 split?
 
-Yes at Indianapolis: 1,265 vs 1,550 vs 1,450 vs cited NWM 1,994. Nora-only loses to Indy persistence. Fall Creek is the increment. Centerton is a thinner yes: 1,734 vs 1,795.
+Science lock: `8b06977`. Yes at Indianapolis: 1,265 vs 1,550 vs 1,450 vs cited NWM 1,994. Nora-only loses to Indy persistence. Fall Creek is the increment. Centerton is a thinner yes: 1,734 vs 1,795.
 
 Site: 03352500 FALL CREEK AT MILLERSVILLE, IN. 16TH STREET 03352875 is incomplete on this split. Noblesville 03349000 is the unused empty-00060 alternate.
 
