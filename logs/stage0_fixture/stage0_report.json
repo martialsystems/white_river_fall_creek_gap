@@ -1,0 +1,83 @@
+{
+  "stage": "0",
+  "fixture": true,
+  "question": "Does lagged Fall Creek (Q) (plus Nora) beat Nora-only persistence at Indianapolis / Centerton on the same WY2019 to 2020 split?",
+  "lag_days": 1,
+  "lag1_locked": true,
+  "skill": {
+    "indianapolis": {
+      "persistence_target": {
+        "rmse_cfs": 110.1358276324362,
+        "mae_cfs": 67.61551724837948
+      },
+      "nora_only": {
+        "rmse_cfs": 107.01188759836474,
+        "mae_cfs": 61.792256778093595,
+        "scale": 1.310507565502139,
+        "intercept": 37.03596926844796,
+        "lag_days": 1
+      },
+      "nora_plus_fall_creek": {
+        "rmse_cfs": 25.2010574866111,
+        "mae_cfs": 20.18387007251785,
+        "coef_nora": 1.1190846474437712,
+        "coef_fall_creek": 0.949153274242755,
+        "intercept": -0.27390466741428554,
+        "lag_days": 1
+      },
+      "nwm_cited": {
+        "rmse_cfs": 1993.77,
+        "source": "fa2e315"
+      }
+    },
+    "centerton": {
+      "persistence_target": {
+        "rmse_cfs": 160.39817010030535,
+        "mae_cfs": 103.78275574977826
+      },
+      "nora_only": {
+        "rmse_cfs": 148.72817809394414,
+        "mae_cfs": 90.76085169977846,
+        "scale": 1.75394079210781,
+        "intercept": 66.17178016027037,
+        "lag_days": 1
+      },
+      "nora_plus_fall_creek": {
+        "rmse_cfs": 48.91761080434204,
+        "mae_cfs": 38.04585133064598,
+        "coef_nora": 1.4941695599037084,
+        "coef_fall_creek": 1.2880522254154436,
+        "intercept": 15.54026736124672,
+        "lag_days": 1
+      },
+      "nwm_cited": {
+        "rmse_cfs": 2414.32,
+        "source": "fa2e315"
+      }
+    }
+  },
+  "verdict": {
+    "indianapolis": "fall_creek_beats_nora_and_persistence",
+    "centerton": "fall_creek_beats_nora_and_persistence"
+  },
+  "predictor_sites": [
+    "03351000",
+    "03352500"
+  ],
+  "label_sites": [
+    "03353000",
+    "03354000"
+  ],
+  "fall_creek_name": "FALL CREEK AT MILLERSVILLE, IN",
+  "anderson_nora_rmse_cfs_cited": 970.78,
+  "anderson_nora_citation": "58859be",
+  "nwm_indy_rmse_cfs_cited": 1993.77,
+  "nwm_citation": "fa2e315",
+  "p_sfha_feature": false,
+  "figures": [
+    "hydrograph.png",
+    "contributions.png"
+  ],
+  "n_days": 1553,
+  "source": "fixture"
+}

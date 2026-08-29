@@ -1,0 +1,22 @@
+{
+  "runtime_checks": [
+    {
+      "id": "unit-tests",
+      "argv": [".venv/bin/python", "-m", "pytest", "tests/", "-q"],
+      "timeout_s": 120,
+      "paths": ["src/**", "tests/**", "scripts/**", "fcgapforge/**", "requirements.txt", "vbd.runtime.json"]
+    },
+    {
+      "id": "fixture-path",
+      "argv": [".venv/bin/python", "scripts/run_fixture.py", "logs/stage0_fixture"],
+      "timeout_s": 60,
+      "paths": ["src/**", "scripts/**", "tests/**"]
+    },
+    {
+      "id": "fcgapforge-sanity",
+      "argv": [".venv/bin/python", "fcgapforge/scripts/sanity_fcgapforge.py"],
+      "timeout_s": 60,
+      "paths": ["fcgapforge/**", "tests/test_fcgapforge_laws.py"]
+    }
+  ]
+}
