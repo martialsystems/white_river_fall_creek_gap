@@ -2,9 +2,9 @@
 
 Does lagged Fall Creek (Q) (plus Nora) beat Nora-only persistence at Indianapolis / Centerton on the same WY2019 to 2020 split?
 
-Yes at Indianapolis. Science lock: `962d503`. Live skill is in `logs/nora_live/`. Holdout RMSE: **1,265** (lag-1 Nora 00060 plus lag-1 Fall Creek 00060) vs **1,550** (scaled lag-1 Nora) vs **1,450** (Indianapolis lag-1 00060) vs **1,994** (NWM v2.1 at Indianapolis, cited `fa2e315`, not downloaded again). Nora-only loses to the target's own persistence. Fall Creek is the increment.
+Yes at Indianapolis. Science lock: `962d503`. Live skill is in `logs/nora_live/`. Holdout RMSE: **1,265** vs **1,450** vs **1,550** vs cited NWM **1,994** (`fa2e315`, not downloaded again). Nora-only (1,550) loses to Indianapolis persistence (1,450): the increment is Fall Creek, not more White River.
 
-Centerton is a thinner yes: **1,734** vs **1,953** (Nora-only) vs **1,795** (Centerton lag-1) vs **2,414** (cited NWM). Eagle Creek and other laterals still sit on that stretch.
+Centerton 1,734 vs 1,795 is a weak yes. That 61 cfs margin is smaller than the honesty used when Ridge lost to persistence on rain-stage. Eagle Creek and the rest of that reach are still open.
 
 Anderson already closed Nora (971 vs 1,243 vs 1,316, `58859be`). This tree is the named tributary between Nora and Centerton. Features are lag-1 USGS daily mean **00060** at Nora and lag-1 **00060** at Fall Creek. Persistence is lag-1 00060 at the target gage.
 
@@ -43,9 +43,9 @@ Cited, not recomputed: Anderson→Nora RMSE 971 cfs (`58859be`). NWM v2.1 Indian
 
 | Predictor of Indianapolis 00060 on day t | RMSE (cfs) | MAE (cfs) |
 |------------------------------------------|-----------:|----------:|
+| 0.37 * Nora lag 1 d + 2.89 * Fall Creek lag 1 d + 207 | 1,265 | 568 |
 | Indianapolis 00060 lag 1 calendar day | 1,450 | 649 |
 | 1.10 * Nora 00060 lag 1 d + 243 | 1,550 | 719 |
-| 0.37 * Nora lag 1 d + 2.89 * Fall Creek lag 1 d + 207 | 1,265 | 568 |
 | NWM v2.1 at Indianapolis (cited fa2e315) | 1,994 | n/a |
 
 | Predictor of Centerton 00060 on day t | RMSE (cfs) | MAE (cfs) |

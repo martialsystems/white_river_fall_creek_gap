@@ -21,6 +21,7 @@ _BANS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("nwm_repull", re.compile(r"\bre-pull(?:ed|ing)? NWM\b", re.I)),
     ("flood_ai", re.compile(r"\bflood AI\b", re.I)),
     ("invented_trib", re.compile(r"\b03353500 is Fall Creek\b", re.I)),
+    ("centerton_closed", re.compile(r"\bFall Creek explains Centerton\b", re.I)),
 )
 
 

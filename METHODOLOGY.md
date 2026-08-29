@@ -2,7 +2,7 @@
 
 Question: Does lagged Fall Creek (Q) (plus Nora) beat Nora-only persistence at Indianapolis / Centerton on the same WY2019 to 2020 split?
 
-Live science is `962d503`. Yes at Indianapolis: 1,265 vs 1,550 vs 1,450 vs cited NWM 1,994. Nora-only loses to Indianapolis lag-1 00060. Fall Creek is the increment. Centerton is a thinner yes: 1,734 vs 1,953 vs 1,795 vs cited NWM 2,414.
+Live science is `962d503`. Yes at Indianapolis: 1,265 vs 1,450 vs 1,550 vs cited NWM 1,994. Nora-only loses to Indianapolis persistence: the increment is Fall Creek, not more White River. Centerton 1,734 vs 1,795 is a weak yes. Eagle Creek and the rest of that reach are still open.
 
 Features are lag-1 USGS daily mean 00060 at Nora (03351000) and lag-1 00060 at FALL CREEK AT MILLERSVILLE, IN (03352500). Labels are WHITE RIVER AT INDIANAPOLIS, IN (03353000) and WHITE RIVER NEAR CENTERTON, IN (03354000). Persistence is lag-1 00060 at the target gage.
 
@@ -31,6 +31,6 @@ Lag locked at 1 calendar day. Train-only OLS. No tau* search. No 2026 overlay.
 
 ## Claims
 
-Allowed: lagged Fall Creek 00060 plus Nora versus Nora-only at Indianapolis / Centerton; Millersville as the official Fall Creek site with a clean daily record; citing Anderson-Nora and NWM RMSEs; Nora-only losing to target persistence.
+Allowed: lagged Fall Creek 00060 plus Nora versus Nora-only at Indianapolis; Millersville as the official Fall Creek site with a clean daily record; citing Anderson-Nora and NWM RMSEs; Nora-only losing to Indianapolis persistence as the control that the increment is Fall Creek.
 
-Banned: P as a forecast; HAND as a FIRM; lag-scatter as inundation; inverting Q to feet; a third figure; restamping NWM-error; calling 03353500 Fall Creek; inventing a tributary when 00060 is empty.
+Banned: P as a forecast; HAND as a FIRM; lag-scatter as inundation; inverting Q to feet; a third figure; restamping NWM-error; calling 03353500 Fall Creek; inventing a tributary when 00060 is empty; treating Centerton 1,734 vs 1,795 as a closed reach.
