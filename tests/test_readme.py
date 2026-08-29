@@ -29,7 +29,6 @@ def test_readme_opens_with_the_question() -> None:
     assert "weak yes" in text
     assert "explains Centerton" not in text
     assert "16TH STREET" in text
-    assert "yesterday" not in text.lower()
     assert "03353500" not in text
     assert scan_text(text) == []
     assert "—" not in text

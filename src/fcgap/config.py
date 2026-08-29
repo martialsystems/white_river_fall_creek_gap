@@ -5,10 +5,7 @@ from __future__ import annotations
 
 from datetime import date
 
-QUESTION = (
-    "Does lagged Fall Creek (Q) (plus Nora) beat Nora-only persistence at "
-    "Indianapolis / Centerton on the same WY2019 to 2020 split?"
-)
+QUESTION = "Does adding Fall Creek help you guess tomorrow's flow at Indianapolis?"
 
 # Official NWIS names. 03352500 is Millersville, not 16th Street.
 # 03352875 FALL CREEK AT 16TH STREET AT INDIANAPOLIS, IN starts 2017-09-30

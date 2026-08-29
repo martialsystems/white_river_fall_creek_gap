@@ -1,12 +1,12 @@
 # White River Fall Creek vs Nora to Indianapolis gap
 
-Does lagged Fall Creek (Q) (plus Nora) beat Nora-only persistence at Indianapolis / Centerton on the same WY2019 to 2020 split?
+Does adding Fall Creek help you guess tomorrow's flow at Indianapolis?
 
-Yes at Indianapolis. Science lock: `962d503`. Live skill is in `logs/nora_live/`. Holdout RMSE: **1,265** vs **1,450** vs **1,550** vs cited NWM **1,994** (`fa2e315`, not downloaded again). Nora-only (1,550) loses to Indianapolis persistence (1,450): the increment is Fall Creek, not more White River.
+Most days, yes. Yesterday at Indianapolis is farther (MAE 649 cfs vs 568 if you add Fall Creek to Nora). On the big days, yes: Nora + Fall Creek drops RMSE from 1,450 to 1,265. Nora-only is worse than yesterday (1,550 / 719): the extra water is Fall Creek, not more White River. NWM at Indianapolis (1,994, `fa2e315`) is last.
 
-Centerton 1,734 vs 1,795 is a weak yes. That 61 cfs margin is smaller than the honesty used when Ridge lost to persistence on rain-stage. Eagle Creek and the rest of that reach are still open.
+So this is not "more White River." It is "the named tributary helps both the peaks and the ordinary day at Indianapolis."
 
-Anderson already closed Nora (971 vs 1,243 vs 1,316, `58859be`). This tree is the named tributary between Nora and Centerton. Features are lag-1 USGS daily mean **00060** at Nora and lag-1 **00060** at Fall Creek. Persistence is lag-1 00060 at the target gage.
+Centerton is a weak yes (1,734 vs 1,795 RMSE; MAE 791 vs 810). Science lock: `962d503`. Anderson already closed Nora (971 vs 1,243 vs 1,316, `58859be`). This tree does not read `p_sfha`.
 
 Fall Creek site: **03352500** FALL CREEK AT MILLERSVILLE, IN. Complete daily 00060 on 2016-10-01 to 2020-12-31. **03352875** FALL CREEK AT 16TH STREET AT INDIANAPOLIS, IN is closer to the mouth but starts 2017-09-30, so it cannot fill train through 2018-09-30. Empty Millersville 00060 would have switched to **03349000** WHITE RIVER AT NOBLESVILLE, IN. Millersville is clean, so Noblesville is unused.
 
