@@ -2,7 +2,7 @@
 
 Does lagged Fall Creek (Q) (plus Nora) beat Nora-only persistence at Indianapolis / Centerton on the same WY2019 to 2020 split?
 
-Yes at Indianapolis. Science lock: `8b06977`. Live skill is in `logs/nora_live/`. Holdout RMSE: **1,265** (lag-1 Nora 00060 plus lag-1 Fall Creek 00060) vs **1,550** (scaled lag-1 Nora) vs **1,450** (Indianapolis lag-1 00060) vs **1,994** (NWM v2.1 at Indianapolis, cited `fa2e315`, not downloaded again). Nora-only loses to the target's own persistence. Fall Creek is the increment.
+Yes at Indianapolis. Science lock: `962d503`. Live skill is in `logs/nora_live/`. Holdout RMSE: **1,265** (lag-1 Nora 00060 plus lag-1 Fall Creek 00060) vs **1,550** (scaled lag-1 Nora) vs **1,450** (Indianapolis lag-1 00060) vs **1,994** (NWM v2.1 at Indianapolis, cited `fa2e315`, not downloaded again). Nora-only loses to the target's own persistence. Fall Creek is the increment.
 
 Centerton is a thinner yes: **1,734** vs **1,953** (Nora-only) vs **1,795** (Centerton lag-1) vs **2,414** (cited NWM). Eagle Creek and other laterals still sit on that stretch.
 

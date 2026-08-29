@@ -45,7 +45,7 @@ NWM_CENTERTON_RMSE_CFS = 2414.32
 NWM_INDY_PERS_RMSE_CFS = 1450.17
 NWM_CENTERTON_PERS_RMSE_CFS = 1794.57
 
-LOCKED_LIVE_COMMIT = "8b06977"
+LOCKED_LIVE_COMMIT = "962d503"
 USER_AGENT = "MartialSystemsResearch/white_river_fall_creek_gap"
 NWIS_DV_URL = (
     "https://waterservices.usgs.gov/nwis/dv/?format=json&sites={site}"

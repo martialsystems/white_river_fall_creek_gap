@@ -2,7 +2,7 @@
 
 Question: Does lagged Fall Creek (Q) (plus Nora) beat Nora-only persistence at Indianapolis / Centerton on the same WY2019 to 2020 split?
 
-Live science is `8b06977`. Yes at Indianapolis: 1,265 vs 1,550 vs 1,450 vs cited NWM 1,994. Nora-only loses to Indianapolis lag-1 00060. Fall Creek is the increment. Centerton is a thinner yes: 1,734 vs 1,953 vs 1,795 vs cited NWM 2,414.
+Live science is `962d503`. Yes at Indianapolis: 1,265 vs 1,550 vs 1,450 vs cited NWM 1,994. Nora-only loses to Indianapolis lag-1 00060. Fall Creek is the increment. Centerton is a thinner yes: 1,734 vs 1,953 vs 1,795 vs cited NWM 2,414.
 
 Features are lag-1 USGS daily mean 00060 at Nora (03351000) and lag-1 00060 at FALL CREEK AT MILLERSVILLE, IN (03352500). Labels are WHITE RIVER AT INDIANAPOLIS, IN (03353000) and WHITE RIVER NEAR CENTERTON, IN (03354000). Persistence is lag-1 00060 at the target gage.
 
