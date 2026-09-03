@@ -79,12 +79,12 @@ Two figures max. Empty Fall Creek 00060 stops (`run_live.py` exit 2).
 | `fcgapforge/` | GraphForge pin |
 
 Parents: 
-- https://github.com/martialsystems/white_river_nwm_error (Indianapolis persistence 1,450 / NWM 1,994 cited)
--  https://github.com/martialsystems/white_river_anderson_nora (971 / 1,243 / 1,316 cited)
+- [![white_river_nwm_error](https://img.shields.io/badge/white__river__nwm__error-2e7d32?style=for-the-badge)](https://github.com/martialsystems/white_river_nwm_error) (Indianapolis persistence 1,450 / NWM 1,994 cited)
+- [![white_river_anderson_nora](https://img.shields.io/badge/white__river__anderson__nora-2e7d32?style=for-the-badge)](https://github.com/martialsystems/white_river_anderson_nora) (971 / 1,243 / 1,316 cited)
 
 Write-up: 
-- https://gist.github.com/martialsystems/1104e5e47b8a04006ec694d289d43639
+- [![White River Q](https://img.shields.io/badge/White_River_Q-2e7d32?style=for-the-badge)](https://gist.github.com/martialsystems/1104e5e47b8a04006ec694d289d43639)
 
 This tree does not read `p_sfha` and is not a flood map.
 
-Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3
+[![Open the research console](https://img.shields.io/badge/Open_the_research_console-2e7d32?style=for-the-badge)](https://martialsystems.github.io/indiana_wx_pages/)
