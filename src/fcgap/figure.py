@@ -70,19 +70,48 @@ def write_contributions(dest: Path, *, fit: dict[str, Any], title: str, subtitle
 
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
+    import numpy as np
 
-    ho = fit["holdout"]
-    nora_c = ho["nora_contrib_cfs"]
-    fc_c = ho["fc_contrib_cfs"]
-    fig, ax = plt.subplots(figsize=(6.4, 3.8))
-    ax.scatter(nora_c, fc_c, s=8, c="#1b6ca8", alpha=0.45, linewidths=0)
-    ax.axhline(0.0, color="#888888", lw=0.6)
-    ax.axvline(0.0, color="#888888", lw=0.6)
-    ax.set_xlabel("Nora lag-1 contribution (cfs)")
-    ax.set_ylabel("Fall Creek lag-1 contribution (cfs)")
-    ax.set_title(title, fontsize=10)
+    indy = fit["skill"]["indianapolis"]
+    labels = ["yesterday", "Nora only", "Nora+FC", "NWM cited"]
+    rmse = [
+        float(indy["persistence_target"]["rmse_cfs"]),
+        float(indy["nora_only"]["rmse_cfs"]),
+        float(indy["nora_plus_fall_creek"]["rmse_cfs"]),
+        float(indy["nwm_cited"]["rmse_cfs"]),
+    ]
+    mae = [
+        float(indy["persistence_target"]["mae_cfs"]),
+        float(indy["nora_only"]["mae_cfs"]),
+        float(indy["nora_plus_fall_creek"]["mae_cfs"]),
+        float("nan"),
+    ]
+    x = np.arange(len(labels), dtype=float)
+    colors = ["#64748b", "#b36b00", "#1b6ca8", "#334155"]
+    fig, axes = plt.subplots(2, 1, figsize=(7.2, 6.2), sharex=True)
+    for ax, vals, ylab, fmt in (
+        (axes[0], rmse, "Holdout RMSE (cfs)", "{:,.0f}"),
+        (axes[1], mae, "Holdout MAE (cfs)", "{:,.0f}"),
+    ):
+        bars = ax.bar(x, [0.0 if v != v else v for v in vals], color=colors)
+        ax.set_ylabel(ylab)
+        for rect, v in zip(bars, vals):
+            if v != v:
+                ax.text(rect.get_x() + rect.get_width() / 2, 0.02, "n/a", ha="center", va="bottom", fontsize=8)
+            else:
+                ax.text(
+                    rect.get_x() + rect.get_width() / 2,
+                    rect.get_height(),
+                    fmt.format(v),
+                    ha="center",
+                    va="bottom",
+                    fontsize=8,
+                )
+    axes[1].set_xticks(x)
+    axes[1].set_xticklabels(labels, fontsize=8)
+    fig.suptitle(title, fontsize=11)
     fig.text(0.5, 0.02, subtitle, ha="center", fontsize=8)
-    fig.subplots_adjust(bottom=0.16, top=0.88, left=0.16, right=0.98)
+    fig.subplots_adjust(bottom=0.14, top=0.90, hspace=0.18, left=0.14, right=0.98)
     dest.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(dest, dpi=130)
     plt.close(fig)
@@ -90,9 +119,11 @@ def write_contributions(dest: Path, *, fit: dict[str, Any], title: str, subtitle
 
 
 def write_two(log_dir: Path, *, fit: dict[str, Any]) -> list[Path]:
-    indy = fit["skill"]["indianapolis"]["nora_plus_fall_creek"]
-    cn = float(indy["coef_nora"])
-    cf = float(indy["coef_fall_creek"])
+    block = fit["skill"]["indianapolis"]
+    nfc = block["nora_plus_fall_creek"]
+    pers = block["persistence_target"]
+    cn = float(nfc["coef_nora"])
+    cf = float(nfc["coef_fall_creek"])
     paths = [
         write_hydrograph(
             log_dir / "hydrograph.png",
@@ -103,10 +134,11 @@ def write_two(log_dir: Path, *, fit: dict[str, Any]) -> list[Path]:
         write_contributions(
             log_dir / "contributions.png",
             fit=fit,
-            title="Holdout contributions at Indianapolis",
+            title="Indianapolis holdout RMSE and MAE",
             subtitle=(
-                f"OLS {cn:.2f} on Nora, {cf:.2f} on Fall Creek Millersville. "
-                "Not a routing mass balance."
+                f"Nora+FC {nfc['rmse_cfs']:,.0f} / {nfc['mae_cfs']:,.0f} beats "
+                f"yesterday {pers['rmse_cfs']:,.0f} / {pers['mae_cfs']:,.0f}. "
+                f"OLS {cn:.2f} on Nora, {cf:.2f} on Fall Creek. Not a routing mass balance."
             ),
         ),
     ]

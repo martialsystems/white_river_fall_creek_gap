@@ -18,9 +18,9 @@ This tree does not read `p_sfha` and does not paint HAND. cfs, not feet. Do not 
 
 Figure 1. Indianapolis 00060, Indianapolis 00060 lag 1 d, scaled Nora 00060 lag 1 d, Nora plus Fall Creek lag 1 d. cfs. 1,265 beats 1,550 and 1,450.
 
-![Figure 2. Nora vs Fall Creek contributions](logs/nora_live/contributions.png)
+![Figure 2. Indianapolis RMSE and MAE](logs/nora_live/contributions.png)
 
-Figure 2. Holdout OLS contributions at Indianapolis: 0.37 * Nora lag 1 d versus 2.89 * Fall Creek lag 1 d. Weight is not a routing mass balance.
+Figure 2. Indianapolis holdout. Nora+FC 1,265 / 568 beats yesterday 1,450 / 649 and Nora-only 1,550 / 719. OLS weights stay in the table. Not a routing mass balance.
 
 ## What was compared
 
