@@ -1,6 +1,6 @@
 # Agent notes: white_river_fall_creek_gap
 
-Public GitHub. MIT. Question: Does lagged Fall Creek (Q) (plus Nora) beat Nora-only persistence at Indianapolis / Centerton on the same WY2019 to 2020 split?
+Public GitHub. MITNC-1.0. Question: Does lagged Fall Creek (Q) (plus Nora) beat Nora-only persistence at Indianapolis / Centerton on the same WY2019 to 2020 split?
 
 Science lock: `962d503`. Yes at Indianapolis: 1,265 vs 1,450 vs 1,550 vs cited NWM 1,994. Nora-only loses to Indy persistence: Fall Creek, not more White River. Centerton 1,734 vs 1,795 is a weak yes. Eagle Creek still open. Do not restamp `962d503`.
 
